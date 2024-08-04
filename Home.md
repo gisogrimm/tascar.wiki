@@ -1,4 +1,4 @@
-Welcome to the TASCAR wiki!
+# TASCAR - Toolbox for Acoustic Scene Creation and Rendering
 
 Please contribute if you would like to share your knowledge with others.
 
