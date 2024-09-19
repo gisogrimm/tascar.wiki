@@ -51,3 +51,5 @@ before loading any session file.
 # Installation on Windows
 
 A preliminary pre-compiled version is available for Windows, see release page on github (https://github.com/gisogrimm/tascar/releases). A manual installation of jack is required, see https://jackaudio.org/.
+
+To start TASCAR on Windows, you may double-click the file `tascar.exe` in the unpacked folder.
